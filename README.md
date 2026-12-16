@@ -9,7 +9,7 @@
 <p align="center">          ◜ ͡  ₊  ¹⁵ʸʳ   𓏼.    he / him    ༉‧₊˚.</p>
 
 
-![Alt Text](https://i.postimg.cc/xdwsHpsj/464b5f1c6cd2818233a7481be859eac9113e43a0.png)
+![Alt Text](https://i.postimg.cc/xCyBP5vG/IMG-1348.png)
 
 
 
