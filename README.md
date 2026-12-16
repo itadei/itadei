@@ -1,6 +1,6 @@
 <div align='center'>
 
-![Alt Text](https://i.postimg.cc/Gm5r0rpB/IMG-1330.png)
+![Alt Text](https://i.postimg.cc/j2TtxCXh/IMG-1341.webp)
 
 
 <p align="center"><sub>₊˚ ⋅    Etho  or  vivienne      ಣ𓈒ֵ۫  ˚
