@@ -1,4 +1,4 @@
-![Alt Text](https://i.postimg.cc/Gm5r0rpB/IMG-1330.png)
+![Alt Text="center"](https://i.postimg.cc/Gm5r0rpB/IMG-1330.png)
 
 <p align="center"><sub>₊˚ ⋅    Etho  or  vivienne      ಣ𓈒ֵ۫  ˚
  </sub>
